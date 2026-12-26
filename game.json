@@ -1,0 +1,13 @@
+{
+  "repo": "SleepingDogsiOS",
+  "revision": "d6cfa02ecdf56335c2c4e65e76d36dc359ba6bc3",
+  "title": "Sleeping Dogs",
+  "disc": "1",
+  "media": "76B40B17",
+  "files": [
+    {
+      "path": "default.xex",
+      "sha256": "82e49d766de980b04d92b91f5dcd2a52fd7a69086b10fae9b80595a972de5e79"
+    }
+  ]
+}
